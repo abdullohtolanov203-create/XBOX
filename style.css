@@ -1,0 +1,286 @@
+header{
+    background-image: url(./e2762b055395707a54785b915261bd2b1932242a\ \(8\).png);
+    height: 100vh;
+    background-size: cover;
+}
+nav img{
+    width: 96px;
+    height: 29px;
+    margin-top: 15px;
+    margin-left: 163px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: #373A3C;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav select{
+    background: none;
+    border: none;
+    width: 86px;
+    color: white;
+}
+nav input{
+    width: 209.8px;
+    height: 25px;
+    border-radius: 4px;
+    border: 1px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav i{
+    color: #8DD83D;
+}
+
+
+
+.box h1{
+    color: white;
+    margin-top: 209px;
+    margin-left: 1000px;
+}
+.box span{
+    font-size: x-large;
+}
+
+.watch{
+    margin-top:100px;
+    margin-left: 1000px;
+}
+.watch button{
+    width: 136px;
+    height: 35px;
+    background-color: #8DD83D;
+    color: white;
+    border: 1px;
+    border-radius: 4px;
+}
+
+
+.secondimg{
+    width: 63px;
+    height: 64px;
+    padding-top: 64px;
+    margin-left: 740px;
+    font-size: 50px;
+    color: white;
+}
+
+.secondhead{
+    background-color: #373A3C;
+    height: 100vh;
+}
+.secondhead h1{
+    margin-left:70px;
+    text-align: center;
+    color: white;
+}
+
+
+.just{
+    display: flex;
+    justify-content: space-around;
+}
+.option img{
+    border-radius: 10px;
+}
+.bacg{
+    width: 318px;
+    height: 180px;
+    background-color: #FAFAFA;
+    border-radius: 10px;
+}
+.bacg img{
+    padding: 45px;
+}
+.option{
+    border-radius: 10px;
+    background-color: white;
+    width: 318px;
+    height: 420px;
+}
+.option p{
+    margin-left: 15px;
+    color:black;
+}
+.option button{
+    margin-top: 20px;
+    margin-left: 15px;
+    width: 278px;
+    height: 60px;
+    background-color: #8DD83D;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+.option h2{
+    margin-left: 15px;
+} 
+
+
+.tip{
+    background-image: url(./fb34b150b17be6feaa42348aed49994d6afa0f5e\ \(1\).png);
+    height: 100vh;
+    background-size: cover;
+}
+.tip h1{
+    margin-top: 0px;
+    color: white;
+    padding: 50px;
+    margin-left: 487px;
+}
+.gam div{
+    width: 318px;
+    height: 400px;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+.gam div img{
+    width: 318px;
+    height: 180px;
+    border-radius: 6px;
+}
+.gam{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 0px;
+}
+.gama p{
+    margin-left: 15px;
+}
+.gama h3{
+    margin-left: 15px;
+}
+.gama button{
+    margin-top: 20px;
+    margin-left: 15px;
+    width: 278px;
+    height: 50px;
+    background-color: #8DD83D;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+.gaman button{
+    margin-top: 80px;
+    margin-left: 15px;
+    width: 278px;
+    height: 50px;
+    background-color: #8DD83D;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+.gaman p{
+     margin-left: 15px;
+}
+
+.buti button{
+    width: 207px;
+    height: 53px;
+    border-radius: 4px;
+    background-color: #686C6F;
+    border: 1px solid gray;
+    margin-top: 50px;
+    margin-left: 640px;
+}
+
+
+
+
+
+.git{
+    background-image: url(./257bad95265d3dffc89baf6f075a8d5ddd46828f.png);
+    height: 600px;
+}
+.git div{
+    margin-left: 20px;
+    padding: 70px;
+}
+.git button{
+    border-radius: 4px;
+    border: 1px solid gray;
+    width: 207px;
+    height: 60px;
+    background-color: #686C6F;
+    color: white;
+}
+.git h1{
+    color: white;
+}
+.git p{
+    color: white;
+}
+
+
+footer{
+    height: 395px;
+    background-color: #373A3C;
+}
+
+.feet{
+    display: flex;
+    justify-content: space-evenly;
+}
+ul h4{
+    color: #7DD42F;
+}
+ul a{
+    color: white;
+    text-decoration: none;
+}
+.feet ul{
+    list-style: none;
+}
+.feet i{
+    color: #8DD83D;
+}
+.feet li{
+    margin-top: 25px;
+}
+footer p{
+    margin-top: 60px;
+    color: #FFFFFF;
+    margin-left: 200px;
+}
+
+
+
+.option:hover{
+    transform: translateY(-20px);
+    transition: 0.5s;
+    box-shadow:0px 12px 24px black ;
+}
+.gama:hover{
+    transform:translateY(-20px);
+    transition: 0.5s;
+    box-shadow: 0px 12px 24px black;
+}
+.gaman:hover{
+    transform:translateY(-20px);
+    transition: 0.5s;
+    box-shadow: 0px 12px 24px black;
+}
+button:hover{
+    border: 1px solid #8DD83D ;
+    background: none;
+    transition: 0.3s;
+    color: black;
+
+}
+.feet a:hover{
+    transition: 0.3s;
+    color: #8DD83D;
+}
+
+
+
+
